@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T20:51:35.340Z",
+  "generatedAt": "2026-12-25T20:52:25.002Z",
   "threshold": 25000,
   "rows": [
     {
@@ -33,7 +33,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-12",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 2
     },
     {
@@ -299,14 +299,14 @@
       "auctionEnd": null,
       "link": "https://sedo.com/search/details/?domain=illinois.com",
       "listingType": "buynow",
-      "marketplace": 4426609,
+      "marketplace": 4426612,
       "auctionValue": 575952,
-      "brokerage": 8331539,
+      "brokerage": 8331545,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-20",
-      "lastSeen": "2026-10-23",
-      "active": false,
-      "sightings": 2
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 3
     },
     {
       "domain": "py.com",
@@ -350,14 +350,14 @@
       "auctionEnd": null,
       "link": "https://sedo.com/search/details/?domain=aquarium.com",
       "listingType": "buynow",
-      "marketplace": 3990322,
-      "auctionValue": 506430,
-      "brokerage": 7175325,
+      "marketplace": 3990325,
+      "auctionValue": 506431,
+      "brokerage": 7175332,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-10",
-      "lastSeen": "2026-10-20",
-      "active": false,
-      "sightings": 3
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 4
     },
     {
       "domain": "dad.com",
@@ -611,7 +611,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-18",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 4
     },
     {
@@ -644,9 +644,9 @@
       "brokerage": 5392184,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 27
+      "sightings": 28
     },
     {
       "domain": "qn.com",
@@ -673,14 +673,14 @@
       "auctionEnd": null,
       "link": "https://sedo.com/search/details/?domain=signature.com",
       "listingType": "buynow",
-      "marketplace": 3093790,
+      "marketplace": 3093789,
       "auctionValue": 396759,
-      "brokerage": 5193691,
+      "brokerage": 5193689,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
-      "active": false,
-      "sightings": 1
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 2
     },
     {
       "domain": "oe.com",
@@ -798,7 +798,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-09",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 6
     },
     {
@@ -899,9 +899,9 @@
       "brokerage": 4082684,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 27
+      "sightings": 28
     },
     {
       "domain": "seafood.com",
@@ -968,7 +968,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-10",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 2
     },
     {
@@ -996,14 +996,14 @@
       "auctionEnd": null,
       "link": "https://sedo.com/search/details/?domain=picture.com",
       "listingType": "buynow",
-      "marketplace": 2368249,
+      "marketplace": 2368250,
       "auctionValue": 286308,
-      "brokerage": 3812005,
+      "brokerage": 3812006,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-14",
-      "lastSeen": "2026-11-02",
-      "active": false,
-      "sightings": 6
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 7
     },
     {
       "domain": "rat.com",
@@ -1053,7 +1053,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-14",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 5
     },
     {
@@ -1189,7 +1189,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-11-01",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 2
     },
     {
@@ -1242,6 +1242,23 @@
       "lastSeen": "2026-11-08",
       "active": false,
       "sightings": 5
+    },
+    {
+      "domain": "creativity.com",
+      "source": "sedo",
+      "price": null,
+      "currency": null,
+      "auctionEnd": null,
+      "link": "https://sedo.com/search/details/?domain=creativity.com",
+      "listingType": "buynow",
+      "marketplace": 2045615,
+      "auctionValue": 225270,
+      "brokerage": 3272385,
+      "alsoSeenOn": [],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 1
     },
     {
       "domain": "tennessee.com",
@@ -1353,14 +1370,14 @@
       "auctionEnd": null,
       "link": "https://sedo.com/search/details/?domain=shrimp.com",
       "listingType": "buynow",
-      "marketplace": 1955877,
+      "marketplace": 1955878,
       "auctionValue": 224767,
       "brokerage": 3130763,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-20",
-      "lastSeen": "2026-11-08",
-      "active": false,
-      "sightings": 4
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 5
     },
     {
       "domain": "blonde.com",
@@ -1460,9 +1477,9 @@
       "brokerage": 2644013,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 27
+      "sightings": 28
     },
     {
       "domain": "fashions.com",
@@ -1630,9 +1647,9 @@
       "brokerage": 2431330,
       "alsoSeenOn": [],
       "firstSeen": "2026-11-08",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 2
+      "sightings": 3
     },
     {
       "domain": "financing.com",
@@ -1681,9 +1698,9 @@
       "brokerage": 2402020,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-27",
-      "lastSeen": "2026-10-29",
-      "active": false,
-      "sightings": 2
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 3
     },
     {
       "domain": "crete.com",
@@ -1693,14 +1710,14 @@
       "auctionEnd": null,
       "link": "https://sedo.com/search/details/?domain=crete.com",
       "listingType": "buynow",
-      "marketplace": 1468242,
+      "marketplace": 1468241,
       "auctionValue": 141882,
-      "brokerage": 2421356,
+      "brokerage": 2421355,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-18",
-      "lastSeen": "2026-10-24",
-      "active": false,
-      "sightings": 2
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 3
     },
     {
       "domain": "sex.co",
@@ -1766,9 +1783,9 @@
       "brokerage": 2361851,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 27
+      "sightings": 28
     },
     {
       "domain": "baja.com",
@@ -2430,7 +2447,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-14",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 6
     },
     {
@@ -2463,9 +2480,9 @@
       "brokerage": 1606143,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-09",
-      "lastSeen": "2026-10-31",
-      "active": false,
-      "sightings": 2
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 3
     },
     {
       "domain": "earthquake.com",
@@ -2477,12 +2494,12 @@
       "listingType": "buynow",
       "marketplace": 912922,
       "auctionValue": 76830,
-      "brokerage": 1658573,
+      "brokerage": 1658574,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-11-08",
-      "active": false,
-      "sightings": 6
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 7
     },
     {
       "domain": "ica.com",
@@ -2698,12 +2715,12 @@
       "listingType": "buynow",
       "marketplace": 781338,
       "auctionValue": 74679,
-      "brokerage": 1413989,
+      "brokerage": 1413990,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-17",
-      "lastSeen": "2026-10-20",
-      "active": false,
-      "sightings": 2
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 3
     },
     {
       "domain": "fas.com",
@@ -2781,14 +2798,14 @@
       "auctionEnd": null,
       "link": "https://sedo.com/search/details/?domain=futons.com",
       "listingType": "buynow",
-      "marketplace": 753987,
-      "auctionValue": 49328,
-      "brokerage": 1488525,
+      "marketplace": 753989,
+      "auctionValue": 49329,
+      "brokerage": 1488528,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-10-26",
-      "active": false,
-      "sightings": 1
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 2
     },
     {
       "domain": "sponge.com",
@@ -3433,7 +3450,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-11",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 5
     },
     {
@@ -3551,9 +3568,9 @@
       "brokerage": 1008493,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 27
+      "sightings": 28
     },
     {
       "domain": "bachelor.com",
@@ -3569,7 +3586,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-10",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 5
     },
     {
@@ -3835,14 +3852,14 @@
       "auctionEnd": null,
       "link": "https://sedo.com/search/details/?domain=it.de",
       "listingType": "buynow",
-      "marketplace": 456374,
+      "marketplace": 456375,
       "auctionValue": 45359,
       "brokerage": 906644,
       "alsoSeenOn": [],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-03",
-      "active": false,
-      "sightings": 1
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 2
     },
     {
       "domain": "protocol.com",
@@ -3976,9 +3993,9 @@
       "brokerage": 869464,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 27
+      "sightings": 28
     },
     {
       "domain": "dominion.com",
@@ -4056,14 +4073,14 @@
       "auctionEnd": null,
       "link": "https://sedo.com/search/details/?domain=deserts.com",
       "listingType": "buynow",
-      "marketplace": 418734,
+      "marketplace": 418735,
       "auctionValue": 38945,
-      "brokerage": 881130,
+      "brokerage": 881131,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-29",
-      "lastSeen": "2026-10-29",
-      "active": false,
-      "sightings": 1
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 2
     },
     {
       "domain": "athletic.com",
@@ -4419,7 +4436,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-24",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 2
     },
     {
@@ -4589,7 +4606,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 2
     },
     {
@@ -4623,7 +4640,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-09",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 6
     },
     {
@@ -4639,9 +4656,9 @@
       "brokerage": 729097,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-20",
-      "lastSeen": "2026-10-29",
-      "active": false,
-      "sightings": 2
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 3
     },
     {
       "domain": "qtv.com",
@@ -4790,11 +4807,11 @@
       "marketplace": 329953,
       "auctionValue": 36226,
       "brokerage": 690535,
-      "alsoSeenOn": [],
+      "alsoSeenOn": ["sedo"],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 27
+      "sightings": 28
     },
     {
       "domain": "rpx.com",
@@ -4963,7 +4980,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-31",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 3
     },
     {
@@ -5184,7 +5201,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 1
     },
     {
@@ -5456,7 +5473,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 1
     },
     {
@@ -5643,7 +5660,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-16",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 4
     },
     {
@@ -5727,9 +5744,9 @@
       "brokerage": 528688,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-27",
-      "lastSeen": "2026-10-27",
-      "active": false,
-      "sightings": 1
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 2
     },
     {
       "domain": "inferno.com",
@@ -6016,9 +6033,9 @@
       "brokerage": 497073,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 27
+      "sightings": 28
     },
     {
       "domain": "btb.com",
@@ -6169,9 +6186,9 @@
       "brokerage": 479071,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 27
+      "sightings": 28
     },
     {
       "domain": "woke.com",
@@ -6203,9 +6220,9 @@
       "brokerage": 473824,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 26
+      "sightings": 27
     },
     {
       "domain": "impression.com",
@@ -6238,7 +6255,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-09",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 4
     },
     {
@@ -6373,9 +6390,9 @@
       "brokerage": 461182,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-20",
-      "lastSeen": "2026-10-21",
-      "active": false,
-      "sightings": 2
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 3
     },
     {
       "domain": "attorney.co",
@@ -6697,7 +6714,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-22",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 4
     },
     {
@@ -6747,9 +6764,9 @@
       "brokerage": 455156,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-11-02",
-      "active": false,
-      "sightings": 5
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 6
     },
     {
       "domain": "diana.com",
@@ -6764,9 +6781,9 @@
       "brokerage": 431093,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 27
+      "sightings": 28
     },
     {
       "domain": "signing.com",
@@ -7071,7 +7088,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 1
     },
     {
@@ -7308,9 +7325,9 @@
       "brokerage": 381413,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 5
+      "sightings": 6
     },
     {
       "domain": "leb.com",
@@ -7530,7 +7547,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-11",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 7
     },
     {
@@ -7547,7 +7564,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-09",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 7
     },
     {
@@ -7717,7 +7734,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-10",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 4
     },
     {
@@ -8006,7 +8023,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 1
     },
     {
@@ -8057,7 +8074,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-09",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 3
     },
     {
@@ -8261,7 +8278,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 1
     },
     {
@@ -8567,7 +8584,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-14",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 5
     },
     {
@@ -8770,9 +8787,9 @@
       "brokerage": 294373,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-23",
-      "lastSeen": "2026-11-08",
-      "active": false,
-      "sightings": 3
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 4
     },
     {
       "domain": "eln.com",
@@ -8923,9 +8940,9 @@
       "brokerage": 291235,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-24",
-      "lastSeen": "2026-10-31",
-      "active": false,
-      "sightings": 3
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 4
     },
     {
       "domain": "jtt.com",
@@ -9263,9 +9280,9 @@
       "brokerage": 276392,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-11-02",
-      "active": false,
-      "sightings": 3
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 4
     },
     {
       "domain": "requirements.com",
@@ -9621,7 +9638,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-10",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 7
     },
     {
@@ -9654,9 +9671,9 @@
       "brokerage": 268501,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-20",
-      "lastSeen": "2026-11-07",
-      "active": false,
-      "sightings": 3
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 4
     },
     {
       "domain": "helios.com",
@@ -9739,9 +9756,9 @@
       "brokerage": 265941,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-11-08",
-      "active": false,
-      "sightings": 4
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 5
     },
     {
       "domain": "iji.com",
@@ -10165,7 +10182,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-21",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 4
     },
     {
@@ -10453,9 +10470,9 @@
       "brokerage": 247243,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 24
+      "sightings": 25
     },
     {
       "domain": "udm.com",
@@ -10521,9 +10538,9 @@
       "brokerage": 239471,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-18",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 3
+      "sightings": 4
     },
     {
       "domain": "broke.com",
@@ -10709,7 +10726,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 1
     },
     {
@@ -10742,9 +10759,9 @@
       "brokerage": 224429,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-10-26",
-      "active": false,
-      "sightings": 2
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 3
     },
     {
       "domain": "concede.com",
@@ -10844,9 +10861,9 @@
       "brokerage": 229036,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-27",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 3
+      "sightings": 4
     },
     {
       "domain": "grx.com",
@@ -10879,7 +10896,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-14",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 8
     },
     {
@@ -10964,7 +10981,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-17",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 3
     },
     {
@@ -11066,7 +11083,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-25",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 3
     },
     {
@@ -11100,7 +11117,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-29",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 2
     },
     {
@@ -11184,9 +11201,9 @@
       "brokerage": 303164,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 27
+      "sightings": 28
     },
     {
       "domain": "fungus.com",
@@ -11385,12 +11402,12 @@
       "listingType": "buynow",
       "marketplace": 110547,
       "auctionValue": 16182,
-      "brokerage": 203706,
+      "brokerage": 203705,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-03",
-      "active": false,
-      "sightings": 2
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 3
     },
     {
       "domain": "qpa.com",
@@ -11491,7 +11508,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-18",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 3
     },
     {
@@ -11575,9 +11592,9 @@
       "brokerage": 219776,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 13
+      "sightings": 14
     },
     {
       "domain": "themind.com",
@@ -11932,9 +11949,9 @@
       "brokerage": 213812,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 14
+      "sightings": 15
     },
     {
       "domain": "ilife.com",
@@ -11967,7 +11984,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-25",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 2
     },
     {
@@ -12102,9 +12119,9 @@
       "brokerage": 182989,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "topdeal.com",
@@ -12340,9 +12357,9 @@
       "brokerage": 195305,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-10",
-      "lastSeen": "2026-10-29",
-      "active": false,
-      "sightings": 4
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 5
     },
     {
       "domain": "lungs.com",
@@ -12528,7 +12545,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-26",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 4
     },
     {
@@ -12680,9 +12697,9 @@
       "brokerage": 175453,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-10",
-      "lastSeen": "2026-10-24",
-      "active": false,
-      "sightings": 2
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 3
     },
     {
       "domain": "mfv.com",
@@ -13088,9 +13105,9 @@
       "brokerage": 205193,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-18",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 19
+      "sightings": 20
     },
     {
       "domain": "immersive.com",
@@ -13395,7 +13412,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-21",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 3
     },
     {
@@ -13564,9 +13581,9 @@
       "brokerage": 254769,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-16",
-      "lastSeen": "2026-10-16",
-      "active": false,
-      "sightings": 1
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 2
     },
     {
       "domain": "ev.co",
@@ -13598,9 +13615,9 @@
       "brokerage": 192756,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 27
+      "sightings": 28
     },
     {
       "domain": "digitallabs.com",
@@ -13894,7 +13911,7 @@
     {
       "domain": "prepaidloans.com",
       "source": "godaddy",
-      "price": 1,
+      "price": 28,
       "currency": "USD",
       "auctionEnd": null,
       "link": "https://auctions.godaddy.com/",
@@ -13904,9 +13921,9 @@
       "brokerage": 202244,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "headhunter.com",
@@ -14057,9 +14074,9 @@
       "brokerage": 151459,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-09",
-      "lastSeen": "2026-10-20",
-      "active": false,
-      "sightings": 2
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 3
     },
     {
       "domain": "lora.com",
@@ -14245,7 +14262,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-14",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 3
     },
     {
@@ -14346,9 +14363,26 @@
       "brokerage": 145035,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-17",
-      "lastSeen": "2026-11-07",
-      "active": false,
-      "sightings": 3
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 4
+    },
+    {
+      "domain": "bxo.com",
+      "source": "sedo",
+      "price": null,
+      "currency": null,
+      "auctionEnd": null,
+      "link": "https://sedo.com/search/details/?domain=bxo.com",
+      "listingType": "buynow",
+      "marketplace": 77912,
+      "auctionValue": 11949,
+      "brokerage": 137941,
+      "alsoSeenOn": [],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 1
     },
     {
       "domain": "eth.golf",
@@ -14500,7 +14534,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-09",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 7
     },
     {
@@ -14771,9 +14805,9 @@
       "brokerage": 141098,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-11",
-      "lastSeen": "2026-11-06",
-      "active": false,
-      "sightings": 3
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 4
     },
     {
       "domain": "telnet.com",
@@ -14993,7 +15027,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 8
     },
     {
@@ -15584,12 +15618,12 @@
       "listingType": "buynow",
       "marketplace": 69781,
       "auctionValue": 10019,
-      "brokerage": 124590,
+      "brokerage": 124591,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-22",
-      "lastSeen": "2026-11-04",
-      "active": false,
-      "sightings": 5
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 6
     },
     {
       "domain": "wej.com",
@@ -15791,9 +15825,9 @@
       "brokerage": 126854,
       "alsoSeenOn": [],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 2
+      "sightings": 3
     },
     {
       "domain": "social.co",
@@ -15944,9 +15978,9 @@
       "brokerage": 126194,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-10-17",
-      "active": false,
-      "sightings": 2
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 3
     },
     {
       "domain": "bee.org",
@@ -16032,6 +16066,23 @@
       "lastSeen": "2026-11-08",
       "active": false,
       "sightings": 22
+    },
+    {
+      "domain": "quickshot.com",
+      "source": "sedo",
+      "price": null,
+      "currency": null,
+      "auctionEnd": null,
+      "link": "https://sedo.com/search/details/?domain=quickshot.com",
+      "listingType": "buynow",
+      "marketplace": 67484,
+      "auctionValue": 4802,
+      "brokerage": 143906,
+      "alsoSeenOn": [],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 1
     },
     {
       "domain": "smartvideo.com",
@@ -16301,9 +16352,9 @@
       "brokerage": 169906,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "ramen.com",
@@ -17424,7 +17475,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 1
     },
     {
@@ -17627,9 +17678,9 @@
       "brokerage": 121316,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 27
+      "sightings": 28
     },
     {
       "domain": "event.ai",
@@ -17651,7 +17702,7 @@
     {
       "domain": "wash.net",
       "source": "godaddy",
-      "price": 777,
+      "price": 1036,
       "currency": "USD",
       "auctionEnd": null,
       "link": "https://auctions.godaddy.com/",
@@ -17661,9 +17712,9 @@
       "brokerage": 108209,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "free.page",
@@ -17798,7 +17849,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 1
     },
     {
@@ -17814,9 +17865,9 @@
       "brokerage": 109736,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 27
+      "sightings": 28
     },
     {
       "domain": "seedhouse.com",
@@ -18035,9 +18086,9 @@
       "brokerage": 120620,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 27
+      "sightings": 28
     },
     {
       "domain": "zerorate.com",
@@ -18055,6 +18106,23 @@
       "lastSeen": "2026-11-08",
       "active": false,
       "sightings": 11
+    },
+    {
+      "domain": "vinos.com",
+      "source": "sedo",
+      "price": 170000,
+      "currency": "EUR",
+      "auctionEnd": null,
+      "link": "https://sedo.com/search/details/?domain=vinos.com",
+      "listingType": "buynow",
+      "marketplace": 57560,
+      "auctionValue": 6796,
+      "brokerage": 107195,
+      "alsoSeenOn": [],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 1
     },
     {
       "domain": "refinancedhomes.com",
@@ -18086,9 +18154,9 @@
       "brokerage": 110582,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-10",
-      "lastSeen": "2026-10-26",
-      "active": false,
-      "sightings": 3
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 4
     },
     {
       "domain": "glute.com",
@@ -18103,9 +18171,9 @@
       "brokerage": 122287,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-09",
-      "lastSeen": "2026-11-02",
-      "active": false,
-      "sightings": 5
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 6
     },
     {
       "domain": "powerplugs.com",
@@ -18562,9 +18630,9 @@
       "brokerage": 99737,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-31",
-      "lastSeen": "2026-10-31",
-      "active": false,
-      "sightings": 1
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 2
     },
     {
       "domain": "versatility.com",
@@ -18579,9 +18647,9 @@
       "brokerage": 120087,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-14",
-      "lastSeen": "2026-10-29",
-      "active": false,
-      "sightings": 3
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 4
     },
     {
       "domain": "forex.travel",
@@ -18699,7 +18767,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-20",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 3
     },
     {
@@ -18885,9 +18953,9 @@
       "brokerage": 107653,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-11-08",
-      "active": false,
-      "sightings": 4
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 5
     },
     {
       "domain": "track.org",
@@ -19141,7 +19209,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-10",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 8
     },
     {
@@ -19311,7 +19379,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-10",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 3
     },
     {
@@ -19395,9 +19463,9 @@
       "brokerage": 107690,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 27
+      "sightings": 28
     },
     {
       "domain": "xiehun.com",
@@ -19463,9 +19531,9 @@
       "brokerage": 110317,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "gqo.com",
@@ -19480,9 +19548,9 @@
       "brokerage": 93418,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-10-27",
-      "active": false,
-      "sightings": 4
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 5
     },
     {
       "domain": "clinica.com",
@@ -19570,6 +19638,23 @@
       "sightings": 2
     },
     {
+      "domain": "tabu.com",
+      "source": "sedo",
+      "price": null,
+      "currency": null,
+      "auctionEnd": null,
+      "link": "https://sedo.com/search/details/?domain=tabu.com",
+      "listingType": "buynow",
+      "marketplace": 51292,
+      "auctionValue": 4924,
+      "brokerage": 99291,
+      "alsoSeenOn": [],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 1
+    },
+    {
       "domain": "fashion.travel",
       "source": "dynadot",
       "price": null,
@@ -19599,9 +19684,9 @@
       "brokerage": 96858,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "intestine.com",
@@ -19617,7 +19702,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 5
     },
     {
@@ -19786,9 +19871,9 @@
       "brokerage": 99448,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 27
+      "sightings": 28
     },
     {
       "domain": "westbank.com",
@@ -19827,7 +19912,7 @@
     {
       "domain": "besttrade.com",
       "source": "godaddy",
-      "price": 126,
+      "price": 205,
       "currency": "USD",
       "auctionEnd": null,
       "link": "https://auctions.godaddy.com/",
@@ -19837,9 +19922,9 @@
       "brokerage": 102954,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "scramble.com",
@@ -20092,9 +20177,9 @@
       "brokerage": 100401,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-23",
-      "lastSeen": "2026-11-04",
-      "active": false,
-      "sightings": 2
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 3
     },
     {
       "domain": "emai.com",
@@ -20398,9 +20483,9 @@
       "brokerage": 93342,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 27
+      "sightings": 28
     },
     {
       "domain": "bigdob.com",
@@ -20552,7 +20637,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 1
     },
     {
@@ -21010,9 +21095,9 @@
       "brokerage": 90439,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-06",
-      "active": false,
-      "sightings": 3
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 4
     },
     {
       "domain": "autorun.com",
@@ -21214,9 +21299,9 @@
       "brokerage": 88371,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-09",
-      "lastSeen": "2026-11-02",
-      "active": false,
-      "sightings": 6
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 7
     },
     {
       "domain": "ploy.com",
@@ -21231,9 +21316,9 @@
       "brokerage": 92715,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-10",
-      "lastSeen": "2026-10-21",
-      "active": false,
-      "sightings": 3
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 4
     },
     {
       "domain": "outlet.org",
@@ -21249,7 +21334,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-20",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 5
     },
     {
@@ -21316,9 +21401,9 @@
       "brokerage": 111284,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-09",
-      "lastSeen": "2026-11-03",
-      "active": false,
-      "sightings": 3
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 4
     },
     {
       "domain": "hotcard.com",
@@ -21520,9 +21605,9 @@
       "brokerage": 99829,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "zmt.top",
@@ -21663,9 +21748,9 @@
     {
       "domain": "mathscourses.com",
       "source": "godaddy",
-      "price": 40,
+      "price": 30,
       "currency": "USD",
-      "auctionEnd": "2026-12-24T18:26:00.000Z",
+      "auctionEnd": "2026-12-25T18:26:00.000Z",
       "link": "https://www.godaddy.com/domain-auctions/mathscourses-com-742964401?isc=json_closeouts",
       "listingType": "buynow",
       "marketplace": 44253,
@@ -21673,9 +21758,9 @@
       "brokerage": 105326,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "megamarket.com",
@@ -21894,9 +21979,9 @@
       "brokerage": 90188,
       "alsoSeenOn": [],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 5
+      "sightings": 6
     },
     {
       "domain": "slots.pro",
@@ -22166,9 +22251,9 @@
       "brokerage": 90956,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 27
+      "sightings": 28
     },
     {
       "domain": "tout.com",
@@ -22507,7 +22592,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-09",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 3
     },
     {
@@ -22966,7 +23051,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-27",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 2
     },
     {
@@ -22999,9 +23084,9 @@
       "brokerage": 88787,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "jeweller.com",
@@ -23135,9 +23220,9 @@
       "brokerage": 84981,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 27
+      "sightings": 28
     },
     {
       "domain": "eth.direct",
@@ -23560,9 +23645,9 @@
       "brokerage": 82684,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-11-08",
-      "active": false,
-      "sightings": 26
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 27
     },
     {
       "domain": "newmarketing.com",
@@ -23917,9 +24002,9 @@
       "brokerage": 72315,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-22",
-      "lastSeen": "2026-10-31",
-      "active": false,
-      "sightings": 2
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 3
     },
     {
       "domain": "laurus.com",
@@ -24138,9 +24223,9 @@
       "brokerage": 88780,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "quickphone.com",
@@ -24377,7 +24462,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 1
     },
     {
@@ -24444,9 +24529,9 @@
       "brokerage": 88424,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "tooel.com",
@@ -24666,7 +24751,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 3
     },
     {
@@ -24801,9 +24886,9 @@
       "brokerage": 75762,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 27
+      "sightings": 28
     },
     {
       "domain": "experimenting.com",
@@ -24903,9 +24988,9 @@
       "brokerage": 78667,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "lovespot.com",
@@ -24944,7 +25029,7 @@
     {
       "domain": "gadget.io",
       "source": "godaddy",
-      "price": 1,
+      "price": 1325,
       "currency": "USD",
       "auctionEnd": null,
       "link": "https://auctions.godaddy.com/",
@@ -24954,9 +25039,9 @@
       "brokerage": 85387,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "occurrence.com",
@@ -24988,9 +25073,9 @@
       "brokerage": 80508,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "casino.creditcard",
@@ -25061,6 +25146,23 @@
       "sightings": 25
     },
     {
+      "domain": "greatflowers.com",
+      "source": "godaddy",
+      "price": 1,
+      "currency": "USD",
+      "auctionEnd": null,
+      "link": "https://auctions.godaddy.com/",
+      "listingType": "auction",
+      "marketplace": 37549,
+      "auctionValue": 3144,
+      "brokerage": 77171,
+      "alsoSeenOn": [],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 1
+    },
+    {
       "domain": "scarer.com",
       "source": "dynadot",
       "price": null,
@@ -25107,9 +25209,9 @@
       "brokerage": 84231,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "chic.golf",
@@ -25299,6 +25401,23 @@
       "sightings": 6
     },
     {
+      "domain": "floodinsurance.com",
+      "source": "sedo",
+      "price": null,
+      "currency": null,
+      "auctionEnd": null,
+      "link": "https://sedo.com/search/details/?domain=floodinsurance.com",
+      "listingType": "buynow",
+      "marketplace": 37141,
+      "auctionValue": 1808,
+      "brokerage": 87114,
+      "alsoSeenOn": [],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 1
+    },
+    {
       "domain": "dossiers.com",
       "source": "atom",
       "price": 157500,
@@ -25363,7 +25482,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-10",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 6
     },
     {
@@ -25481,9 +25600,9 @@
       "brokerage": 85434,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "shops.xin",
@@ -25532,9 +25651,9 @@
       "brokerage": 68472,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 27
+      "sightings": 28
     },
     {
       "domain": "urethratreatment.com",
@@ -25856,7 +25975,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 1
     },
     {
@@ -25872,9 +25991,9 @@
       "brokerage": 79755,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-18",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 5
+      "sightings": 6
     },
     {
       "domain": "horsetickets.com",
@@ -26433,9 +26552,9 @@
       "brokerage": 72421,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 25
+      "sightings": 26
     },
     {
       "domain": "winetrade.com",
@@ -26603,9 +26722,9 @@
       "brokerage": 74968,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "alimony.shop",
@@ -26620,9 +26739,9 @@
       "brokerage": 84931,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "arrange.com",
@@ -26739,9 +26858,9 @@
       "brokerage": 72139,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 26
+      "sightings": 27
     },
     {
       "domain": "bamba.com",
@@ -26825,7 +26944,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 1
     },
     {
@@ -27035,9 +27154,9 @@
     {
       "domain": "foreclosures.site",
       "source": "godaddy",
-      "price": 40,
+      "price": 30,
       "currency": "USD",
-      "auctionEnd": "2026-12-24T16:29:00.000Z",
+      "auctionEnd": "2026-12-25T16:29:00.000Z",
       "link": "https://www.godaddy.com/domain-auctions/foreclosures-site-743038990?isc=json_closeouts",
       "listingType": "buynow",
       "marketplace": 34752,
@@ -27045,9 +27164,9 @@
       "brokerage": 104242,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "descendant.com",
@@ -27232,9 +27351,9 @@
       "brokerage": 67670,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 27
+      "sightings": 28
     },
     {
       "domain": "celebs.mobi",
@@ -27334,9 +27453,9 @@
       "brokerage": 71656,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-10-22",
-      "active": false,
-      "sightings": 3
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 4
     },
     {
       "domain": "adcraft.com",
@@ -27509,6 +27628,23 @@
       "sightings": 17
     },
     {
+      "domain": "redemptions.com",
+      "source": "godaddy",
+      "price": 1,
+      "currency": "USD",
+      "auctionEnd": null,
+      "link": "https://auctions.godaddy.com/",
+      "listingType": "auction",
+      "marketplace": 34115,
+      "auctionValue": 2243,
+      "brokerage": 69472,
+      "alsoSeenOn": [],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 1
+    },
+    {
       "domain": "squeak.top",
       "source": "dynadot",
       "price": 1,
@@ -27538,9 +27674,9 @@
       "brokerage": 76526,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-18",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 19
+      "sightings": 20
     },
     {
       "domain": "geraldine.top",
@@ -27562,7 +27698,7 @@
     {
       "domain": "bigloo.com",
       "source": "godaddy",
-      "price": 1,
+      "price": 11,
       "currency": "USD",
       "auctionEnd": null,
       "link": "https://auctions.godaddy.com/",
@@ -27572,9 +27708,9 @@
       "brokerage": 76973,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "meant.com",
@@ -27844,9 +27980,9 @@
       "brokerage": 68984,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 27
+      "sightings": 28
     },
     {
       "domain": "bridal.pro",
@@ -28270,7 +28406,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-14",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 3
     },
     {
@@ -28643,9 +28779,9 @@
       "brokerage": 70179,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-09",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 3
+      "sightings": 4
     },
     {
       "domain": "porno.schule",
@@ -28694,9 +28830,9 @@
       "brokerage": 72815,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 27
+      "sightings": 28
     },
     {
       "domain": "skytrack.com",
@@ -28813,9 +28949,9 @@
       "brokerage": 65297,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 27
+      "sightings": 28
     },
     {
       "domain": "eway.global",
@@ -28830,9 +28966,9 @@
       "brokerage": 60692,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "kavos.com",
@@ -28864,9 +29000,9 @@
       "brokerage": 69183,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 27
+      "sightings": 28
     },
     {
       "domain": "wealthbank.com",
@@ -29272,9 +29408,9 @@
       "brokerage": 62854,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "ominous.com",
@@ -29425,9 +29561,9 @@
       "brokerage": 70326,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 27
+      "sightings": 28
     },
     {
       "domain": "serv.bio",
@@ -29562,7 +29698,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 1
     },
     {
@@ -29736,6 +29872,23 @@
       "sightings": 20
     },
     {
+      "domain": "sirc.com",
+      "source": "godaddy",
+      "price": 1,
+      "currency": "USD",
+      "auctionEnd": null,
+      "link": "https://auctions.godaddy.com/",
+      "listingType": "auction",
+      "marketplace": 31660,
+      "auctionValue": 3023,
+      "brokerage": 61759,
+      "alsoSeenOn": [],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 1
+    },
+    {
       "domain": "videoboxing.com",
       "source": "dynadot",
       "price": null,
@@ -29834,7 +29987,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-09",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 3
     },
     {
@@ -29850,9 +30003,9 @@
       "brokerage": 66965,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "rentalist.com",
@@ -30513,9 +30666,9 @@
       "brokerage": 75033,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "stream.mobi",
@@ -30649,9 +30802,9 @@
       "brokerage": 63268,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 25
+      "sightings": 26
     },
     {
       "domain": "touristvisas.com",
@@ -30853,9 +31006,9 @@
       "brokerage": 61110,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-10-20",
-      "active": false,
-      "sightings": 2
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 3
     },
     {
       "domain": "cental.cn",
@@ -30972,9 +31125,9 @@
       "brokerage": 70921,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-23",
-      "lastSeen": "2026-11-03",
-      "active": false,
-      "sightings": 2
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 3
     },
     {
       "domain": "faxcentre.com",
@@ -31550,9 +31703,9 @@
       "brokerage": 68588,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "taxlist.com",
@@ -31992,9 +32145,9 @@
       "brokerage": 59356,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 27
+      "sightings": 28
     },
     {
       "domain": "eth.cruises",
@@ -32264,9 +32417,9 @@
       "brokerage": 61305,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 27
+      "sightings": 28
     },
     {
       "domain": "dailytrend.com",
@@ -32332,9 +32485,9 @@
       "brokerage": 67210,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 27
+      "sightings": 28
     },
     {
       "domain": "jobone.com",
@@ -32383,16 +32536,16 @@
       "brokerage": 57856,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 26
+      "sightings": 27
     },
     {
       "domain": "pti.global",
       "source": "godaddy",
-      "price": 11,
+      "price": 5,
       "currency": "USD",
-      "auctionEnd": "2026-12-24T21:17:00.000Z",
+      "auctionEnd": "2026-12-25T21:17:00.000Z",
       "link": "https://www.godaddy.com/domain-auctions/pti-global-742670366?isc=json_closeouts",
       "listingType": "buynow",
       "marketplace": 29424,
@@ -32400,9 +32553,9 @@
       "brokerage": 53192,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "memorization.ai",
@@ -32417,9 +32570,9 @@
       "brokerage": 65342,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 27
+      "sightings": 28
     },
     {
       "domain": "experienced.com",
@@ -32825,9 +32978,9 @@
       "brokerage": 60786,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-20",
-      "lastSeen": "2026-11-04",
-      "active": false,
-      "sightings": 3
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 4
     },
     {
       "domain": "puzzle.ai",
@@ -32842,9 +32995,9 @@
       "brokerage": 57732,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-18",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 19
+      "sightings": 20
     },
     {
       "domain": "bankmarket.com",
@@ -33080,9 +33233,9 @@
       "brokerage": 58886,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "cyberboard.com",
@@ -33427,9 +33580,9 @@
     {
       "domain": "cableproviders.org",
       "source": "godaddy",
-      "price": 50,
+      "price": 40,
       "currency": "USD",
-      "auctionEnd": "2026-12-24T20:55:00.000Z",
+      "auctionEnd": "2026-12-25T20:55:00.000Z",
       "link": "https://www.godaddy.com/domain-auctions/cableproviders-org-742988422?isc=json_closeouts",
       "listingType": "buynow",
       "marketplace": 28678,
@@ -33437,9 +33590,9 @@
       "brokerage": 69674,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "steam.co",
@@ -33471,9 +33624,9 @@
       "brokerage": 59538,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "demi.ca",
@@ -33947,9 +34100,9 @@
       "brokerage": 57309,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 26
+      "sightings": 27
     },
     {
       "domain": "bankruptcy.pro",
@@ -34158,9 +34311,9 @@
     {
       "domain": "reverie.global",
       "source": "godaddy",
-      "price": 40,
+      "price": 30,
       "currency": "USD",
-      "auctionEnd": "2026-12-24T19:52:00.000Z",
+      "auctionEnd": "2026-12-25T19:52:00.000Z",
       "link": "https://www.godaddy.com/domain-auctions/reverie-global-743022575?isc=json_closeouts",
       "listingType": "buynow",
       "marketplace": 28230,
@@ -34168,9 +34321,9 @@
       "brokerage": 55805,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "lehrbuch.info",
@@ -34219,9 +34372,9 @@
       "brokerage": 57238,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "kaxo.com",
@@ -34273,6 +34426,23 @@
       "lastSeen": "2026-11-07",
       "active": false,
       "sightings": 3
+    },
+    {
+      "domain": "autodealer.info",
+      "source": "parkio",
+      "price": null,
+      "currency": null,
+      "auctionEnd": "2026-12-26T00:00:00.000Z",
+      "link": "https://park.io/domains/view/autodealer.info",
+      "listingType": "drop",
+      "marketplace": 28196,
+      "auctionValue": 1316,
+      "brokerage": 65113,
+      "alsoSeenOn": [],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 1
     },
     {
       "domain": "cfm.inc",
@@ -34396,9 +34566,9 @@
     {
       "domain": "banjara.fun",
       "source": "godaddy",
-      "price": 30,
+      "price": 11,
       "currency": "USD",
-      "auctionEnd": "2026-12-24T18:53:00.000Z",
+      "auctionEnd": "2026-12-25T18:53:00.000Z",
       "link": "https://www.godaddy.com/domain-auctions/banjara-fun-741828765?isc=json_closeouts",
       "listingType": "buynow",
       "marketplace": 28118,
@@ -34406,9 +34576,9 @@
       "brokerage": 62734,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "remedies.mx",
@@ -34508,9 +34678,9 @@
       "brokerage": 64090,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "multiagent.com",
@@ -34951,7 +35121,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 1
     },
     {
@@ -34985,7 +35155,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-22",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 3
     },
     {
@@ -35036,7 +35206,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-11",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 4
     },
     {
@@ -35087,7 +35257,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-10-18",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 3
     },
     {
@@ -35478,7 +35648,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 1
     },
     {
@@ -35546,7 +35716,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 1
     },
     {
@@ -35579,9 +35749,9 @@
       "brokerage": 53262,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-10-22",
-      "active": false,
-      "sightings": 2
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 3
     },
     {
       "domain": "chaser.com",
@@ -35620,9 +35790,9 @@
     {
       "domain": "spelledwrong.com",
       "source": "godaddy",
-      "price": 50,
+      "price": 40,
       "currency": "USD",
-      "auctionEnd": "2026-12-24T20:42:00.000Z",
+      "auctionEnd": "2026-12-25T20:42:00.000Z",
       "link": "https://www.godaddy.com/domain-auctions/spelledwrong-com-743201881?isc=json_closeouts",
       "listingType": "buynow",
       "marketplace": 27385,
@@ -35630,9 +35800,9 @@
       "brokerage": 65288,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "roject.com",
@@ -35739,9 +35909,9 @@
     {
       "domain": "alliance.global",
       "source": "godaddy",
-      "price": 40,
+      "price": 30,
       "currency": "USD",
-      "auctionEnd": "2026-12-24T17:22:00.000Z",
+      "auctionEnd": "2026-12-25T17:22:00.000Z",
       "link": "https://www.godaddy.com/domain-auctions/alliance-global-742952092?isc=json_closeouts",
       "listingType": "buynow",
       "marketplace": 27335,
@@ -35749,9 +35919,9 @@
       "brokerage": 49619,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "armedmen.com",
@@ -36463,9 +36633,9 @@
       "brokerage": 55662,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 26
+      "sightings": 27
     },
     {
       "domain": "earmarks.org",
@@ -36621,6 +36791,23 @@
       "sightings": 11
     },
     {
+      "domain": "pisces.com",
+      "source": "sedo",
+      "price": null,
+      "currency": null,
+      "auctionEnd": null,
+      "link": "https://sedo.com/search/details/?domain=pisces.com",
+      "listingType": "buynow",
+      "marketplace": 26782,
+      "auctionValue": 1052,
+      "brokerage": 62727,
+      "alsoSeenOn": [],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 1
+    },
+    {
       "domain": "icp.global",
       "source": "dynadot",
       "price": null,
@@ -36774,6 +36961,23 @@
       "sightings": 1
     },
     {
+      "domain": "livve.com",
+      "source": "godaddy",
+      "price": 1,
+      "currency": "USD",
+      "auctionEnd": null,
+      "link": "https://auctions.godaddy.com/",
+      "listingType": "auction",
+      "marketplace": 26727,
+      "auctionValue": 1935,
+      "brokerage": 54599,
+      "alsoSeenOn": [],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "active": true,
+      "sightings": 1
+    },
+    {
       "domain": "apprecia.com",
       "source": "atom",
       "price": 11695,
@@ -36905,9 +37109,9 @@
       "brokerage": 60329,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "travelparty.com",
@@ -36956,9 +37160,9 @@
       "brokerage": 60037,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "jambo.global",
@@ -37195,7 +37399,7 @@
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
       "lastSeen": "2026-12-24",
-      "active": true,
+      "active": false,
       "sightings": 1
     },
     {
@@ -37449,9 +37653,9 @@
       "brokerage": 51823,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 27
+      "sightings": 28
     },
     {
       "domain": "nearside.com",
@@ -37762,9 +37966,9 @@
     {
       "domain": "waterdetectors.net",
       "source": "godaddy",
-      "price": 50,
+      "price": 40,
       "currency": "USD",
-      "auctionEnd": "2026-12-24T21:21:00.000Z",
+      "auctionEnd": "2026-12-25T21:21:00.000Z",
       "link": "https://www.godaddy.com/domain-auctions/waterdetectors-net-742449195?isc=json_closeouts",
       "listingType": "buynow",
       "marketplace": 26328,
@@ -37772,9 +37976,9 @@
       "brokerage": 64870,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "apartments.irish",
@@ -38136,7 +38340,7 @@
     {
       "domain": "ccas.com",
       "source": "godaddy",
-      "price": 155,
+      "price": 313,
       "currency": "USD",
       "auctionEnd": null,
       "link": "https://auctions.godaddy.com/",
@@ -38146,9 +38350,9 @@
       "brokerage": 52895,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "nutri.org",
@@ -38486,9 +38690,9 @@
       "brokerage": 51186,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "judging.com",
@@ -38510,9 +38714,9 @@
     {
       "domain": "accel.global",
       "source": "godaddy",
-      "price": 40,
+      "price": 30,
       "currency": "USD",
-      "auctionEnd": "2026-12-24T17:33:00.000Z",
+      "auctionEnd": "2026-12-25T17:33:00.000Z",
       "link": "https://www.godaddy.com/domain-auctions/accel-global-742963202?isc=json_closeouts",
       "listingType": "buynow",
       "marketplace": 25906,
@@ -38520,9 +38724,9 @@
       "brokerage": 47962,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "the.io",
@@ -38673,9 +38877,9 @@
       "brokerage": 68521,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "bathroomstands.com",
@@ -38826,9 +39030,9 @@
       "brokerage": 60575,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "electric.io",
@@ -38911,9 +39115,9 @@
       "brokerage": 82860,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 13
+      "sightings": 14
     },
     {
       "domain": "wisdom.io",
@@ -39081,9 +39285,9 @@
       "brokerage": 52995,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "apg.global",
@@ -39455,9 +39659,9 @@
       "brokerage": 45954,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "compass.ai",
@@ -39642,9 +39846,9 @@
       "brokerage": 59022,
       "alsoSeenOn": [],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 25
+      "sightings": 26
     },
     {
       "domain": "campout.com",
@@ -40169,9 +40373,9 @@
       "brokerage": 54724,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "bref.ca",
@@ -40288,9 +40492,9 @@
       "brokerage": 44827,
       "alsoSeenOn": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "active": true,
-      "sightings": 1
+      "sightings": 2
     },
     {
       "domain": "findcash.com",
